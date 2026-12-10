@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.opensay/slack-mcp",
+  "title": "OpenSay for Slack",
+  "description": "Anonymous Slack feedback, /whisper whistleblower hotlines, pulse surveys, pricing & install tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://opensay.co/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.opensay.co/mcp"
+    }
+  ],
+  "_meta": {
+    "co.opensay/metadata": {
+      "slackAppId": "AH64TE3NC",
+      "freeTrialDays": 7,
+      "privacyInvariant": "Zero individual reporter identities or message-to-user mappings are exposed to LLMs.",
+      "documentationUrl": "https://opensay.co/llms.txt",
+      "agentCardUrl": "https://opensay.co/.well-known/agent-card.json"
+    }
+  }
+}
