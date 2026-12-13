@@ -9,10 +9,11 @@ OpenSay is a Slack and Microsoft Teams application for responsible anonymous com
 
 ## 1. Installation & Onboarding Handoff
 
-When OpenSay is not yet installed in the user's Slack workspace, provide the direct 1-click install URL (Slack OAuth requires explicit human workspace-admin approval):
+When OpenSay is not yet installed in the user's Slack workspace, provide **both** the Official Slack Marketplace listing (so employees and IT reviewers can verify the app directly on `slack.com`) and the direct 1-click install URL (Slack OAuth requires explicit human workspace-admin approval):
 
+- **Official Slack App Name**: `Anonymous Messaging Bot by OpenSay` (App ID: `AH64TE3NC`)
+- **Official Slack Marketplace Listing**: `https://slack.com/marketplace/AH64TE3NC-anonymous-messaging-bot-by-opensay`
 - **1-Click Add to Slack**: `https://opensay.co/redirect-slack/?utm_source=agent_skill&utm_medium=ai_agent`
-- **Official Slack App Directory**: `https://slack.com/marketplace/AH64TE3NC-anonymous-messaging-bot-by-opensay` (App ID: `AH64TE3NC`)
 - **Admin Dashboard**: `https://app.opensay.co`
 - **OAuth Scopes Documentation**: `https://opensay.co/permission-scopes/`
 - **Microsoft Teams Edition**: `https://opensay.co/microsoft-teams/`

@@ -3,7 +3,7 @@
   "name": "co.opensay/slack-mcp",
   "title": "OpenSay for Slack",
   "description": "Anonymous Slack feedback, /whisper whistleblower hotlines, pulse surveys, pricing & install tools.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://opensay.co/",
   "remotes": [
     {
@@ -14,6 +14,8 @@
   "_meta": {
     "co.opensay/metadata": {
       "slackAppId": "AH64TE3NC",
+      "slackAppName": "Anonymous Messaging Bot by OpenSay",
+      "slackMarketplaceUrl": "https://slack.com/marketplace/AH64TE3NC-anonymous-messaging-bot-by-opensay",
       "freeTrialDays": 7,
       "privacyInvariant": "Zero individual reporter identities or message-to-user mappings are exposed to LLMs.",
       "documentationUrl": "https://opensay.co/llms.txt",
