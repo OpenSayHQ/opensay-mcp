@@ -1,4 +1,6 @@
 # OpenSay for Slack: Remote MCP Server & Agent Skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-opensayhq-opensay-mcp-fd6a3493/badge.svg)](https://www.tensorblock.co/mcp/servers/github-opensayhq-opensay-mcp-fd6a3493)
+
 
 [![OpenSay MCP connector on Glama](https://glama.ai/mcp/connectors/co.opensay/slack-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.opensay/slack-mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-co.opensay%2Fslack--mcp-6D6DAA)](https://registry.modelcontextprotocol.io/v0/servers?search=co.opensay/slack-mcp)
